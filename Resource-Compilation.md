@@ -5,4 +5,5 @@
 # Documentation-related Resources
 **Keyboard Layout Editor**: http://www.keyboard-layout-editor.com/#/
 - Used to create and set the color highlighting for the keyboard shortcuts help
+- The KeyCool 84 Preset Template is used in the keyboard-layout image in the shortcut keys help
 
